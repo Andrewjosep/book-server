@@ -125,8 +125,8 @@ exports.booksPaymentController = async (req, res) => {
     }]
 
     const session = await stripe.checkout.sessions.create({
-        success_url: 'http://localhost:5173/payment-success',
-        cancel_url: 'http://localhost:5173/payment-failed',
+        success_url: 'https://book-store-iota-tan.vercel.app/payment-success',
+        cancel_url: 'https://book-store-iota-tan.vercel.app/payment-failed',
         line_items,
         mode: 'payment',
         allowed_payment_method_types: ['card']
